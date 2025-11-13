@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F7F3E8;
+    color: #4A3C31;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+h1,
+h2,
+p {
+    color: #4A3C31;
+    text-align: center;
+    margin: 10px 0;
+}
+
+h2#mensagem {
+    font-weight: bold;
+    min-height: 1.2em;
+}
+
+
+#grid-container {
+    margin: 20px 0;
+}
+
+.linha {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.celula {
+    width: 50px;
+    height: 50px;
+    border: 2px solid #252624;
+    margin: 3px;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #4A3C31;
+}
+
+#input-area {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+#input-palpite {
+    font-size: 18px;
+    padding: 10px;
+    text-transform: uppercase;
+    background-color: #FFFFFF;
+    border: 2px solid #B5C9A4;
+    color: #4A3C31;
+    border-radius: 5px;
+    width: 200px;
+    text-align: center;
+}
+
+
+#btn-checar {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 20px;
+    background-color: #D4A373;
+    /* --golden-brown */
+    color: #F7F3E8;
+    /* --cream-yellow */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#btn-checar:hover {
+    background-color: #B5C9A4;
+    color: #4A3C31;
+}
+
+
+.certo,
+.lugar-errado,
+.errado {
+    color: white;
+}
+
+.certo {
+    background-color: #6aaa64;
+    border-color: #6aaa64;
+}
+
+.lugar-errado {
+    background-color: #ac9633;
+    border-color: #ac9633;
+}
+
+.errado {
+    background-color: #191918;
+    border-color: #191918;
+}
